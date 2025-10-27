@@ -1,0 +1,21 @@
+{
+  "input_dir": "input",
+  "output_dir": "output",
+  "log_dir": "logs",
+  "temp_dir": "temp",
+  "enabled_formats": ["excel", "csv"],
+  "database": {
+    "enabled": false,
+    "dialect": "sqlite",
+    "dsn": "sqlite:///output/pdf_data_extractor_ai.db"
+  },
+  "advanced_options": {
+    "ai_field_detection": false,
+    "classification": false,
+    "scheduled_runs": false
+  },
+  "scheduler": {
+    "enabled": false,
+    "cron": "0 9 * * 1"
+  }
+}
