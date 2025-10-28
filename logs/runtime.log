@@ -1,0 +1,341 @@
+2025-10-26 14:09:00,291 [INFO] Se configuro el logger y se preparo la salida de logs
+2025-10-26 14:09:00,292 [INFO] Se cargo la configuracion desde config.json
+2025-10-26 14:09:00,294 [INFO] Se construyo el contexto de procesamiento
+2025-10-26 14:09:00,313 [INFO] Se inicio la instancia de APScheduler
+2025-10-26 14:09:00,313 [INFO] Se preparo el estado inicial de la GUI
+2025-10-26 14:13:08,102 [INFO] Se configuro el logger y se preparo la salida de logs
+2025-10-26 14:13:08,103 [INFO] Se cargo la configuracion desde config.json
+2025-10-26 14:13:08,105 [INFO] Se construyo el contexto de procesamiento
+2025-10-26 14:13:08,124 [INFO] Se inicio la instancia de APScheduler
+2025-10-26 14:13:08,124 [INFO] Se preparo el estado inicial de la GUI
+2025-10-26 14:13:08,124 [INFO] Se inicio la interfaz grafica
+2025-10-26 14:18:32,336 [INFO] Se actualizo el contexto con los datos de la GUI
+2025-10-26 14:18:32,337 [INFO] Se lanzo el hilo de procesamiento en segundo plano
+2025-10-26 14:18:32,341 [INFO] Se inicio la lectura de PDFs
+2025-10-26 14:18:32,853 [INFO] Se analizo el PDF factura_demo.pdf
+2025-10-26 14:18:33,279 [INFO] Se analizo el PDF factura_internacional.pdf
+2025-10-26 14:18:33,716 [INFO] Se analizo el PDF factura_servicios.pdf
+2025-10-26 14:18:34,146 [INFO] Se analizo el PDF nomina_admin.pdf
+2025-10-26 14:18:34,573 [INFO] Se analizo el PDF nomina_tecnico.pdf
+2025-10-26 14:18:34,573 [INFO] Se agregaron campos detectados por IA a factura_demo.pdf
+2025-10-26 14:18:34,573 [INFO] Se asigno la etiqueta sin_clasificar a factura_demo.pdf
+2025-10-26 14:18:34,575 [INFO] Se limpio la estructura del documento
+2025-10-26 14:18:34,579 [INFO] Se agregaron campos detectados por IA a factura_internacional.pdf
+2025-10-26 14:18:34,579 [INFO] Se asigno la etiqueta sin_clasificar a factura_internacional.pdf
+2025-10-26 14:18:34,581 [INFO] Se limpio la estructura del documento
+2025-10-26 14:18:34,585 [INFO] Se agregaron campos detectados por IA a factura_servicios.pdf
+2025-10-26 14:18:34,585 [INFO] Se asigno la etiqueta sin_clasificar a factura_servicios.pdf
+2025-10-26 14:18:34,586 [INFO] Se limpio la estructura del documento
+2025-10-26 14:18:34,590 [INFO] Se agregaron campos detectados por IA a nomina_admin.pdf
+2025-10-26 14:18:34,590 [INFO] Se asigno la etiqueta sin_clasificar a nomina_admin.pdf
+2025-10-26 14:18:34,591 [INFO] Se limpio la estructura del documento
+2025-10-26 14:18:34,593 [INFO] Se agregaron campos detectados por IA a nomina_tecnico.pdf
+2025-10-26 14:18:34,593 [INFO] Se asigno la etiqueta sin_clasificar a nomina_tecnico.pdf
+2025-10-26 14:18:34,594 [INFO] Se limpio la estructura del documento
+2025-10-26 14:18:35,142 [INFO] Se exporto el resultado a Excel
+2025-10-26 14:18:35,148 [INFO] Se exporto el resultado a CSV
+2025-10-26 14:18:35,150 [INFO] Se finalizo el procesamiento
+2025-10-26 14:19:38,672 [INFO] Se detuvo el programador
+2025-10-26 16:23:09,350 [INFO] Se configuro el logger y se preparo la salida de logs
+2025-10-26 16:23:09,351 [INFO] Se cargo la configuracion desde config.json
+2025-10-26 16:23:09,352 [INFO] Se construyo el contexto de procesamiento
+2025-10-26 16:23:09,376 [INFO] Se inicio la instancia de APScheduler
+2025-10-26 16:23:09,376 [INFO] Se preparo el estado inicial de la GUI
+2025-10-26 16:23:09,376 [INFO] Se inicio la interfaz grafica
+2025-10-26 16:23:47,799 [INFO] Se actualizo el contexto con los datos de la GUI
+2025-10-26 16:23:47,800 [INFO] Se lanzo el hilo de procesamiento en segundo plano
+2025-10-26 16:23:47,801 [INFO] Se inicio la lectura de PDFs
+2025-10-26 16:23:47,840 [INFO] Se extrajo el texto de factura_demo.pdf con pdfplumber
+2025-10-26 16:23:48,345 [INFO] Se analizo el PDF factura_demo.pdf
+2025-10-26 16:23:48,379 [INFO] Se extrajo el texto de factura_internacional.pdf con pdfplumber
+2025-10-26 16:23:48,792 [INFO] Se analizo el PDF factura_internacional.pdf
+2025-10-26 16:23:48,831 [INFO] Se extrajo el texto de factura_servicios.pdf con pdfplumber
+2025-10-26 16:23:49,246 [INFO] Se analizo el PDF factura_servicios.pdf
+2025-10-26 16:23:49,281 [INFO] Se extrajo el texto de nomina_admin.pdf con pdfplumber
+2025-10-26 16:23:49,690 [INFO] Se analizo el PDF nomina_admin.pdf
+2025-10-26 16:23:49,724 [INFO] Se extrajo el texto de nomina_tecnico.pdf con pdfplumber
+2025-10-26 16:23:50,138 [INFO] Se analizo el PDF nomina_tecnico.pdf
+2025-10-26 16:23:50,140 [INFO] Se agregaron campos detectados por IA a factura_demo.pdf
+2025-10-26 16:23:50,140 [INFO] Se asigno la etiqueta sin_clasificar a factura_demo.pdf
+2025-10-26 16:23:50,141 [INFO] Se limpio la estructura del documento
+2025-10-26 16:23:50,143 [INFO] Se agregaron campos detectados por IA a factura_internacional.pdf
+2025-10-26 16:23:50,143 [INFO] Se asigno la etiqueta sin_clasificar a factura_internacional.pdf
+2025-10-26 16:23:50,145 [INFO] Se limpio la estructura del documento
+2025-10-26 16:23:50,146 [INFO] Se agregaron campos detectados por IA a factura_servicios.pdf
+2025-10-26 16:23:50,146 [INFO] Se asigno la etiqueta sin_clasificar a factura_servicios.pdf
+2025-10-26 16:23:50,147 [INFO] Se limpio la estructura del documento
+2025-10-26 16:23:50,149 [INFO] Se agregaron campos detectados por IA a nomina_admin.pdf
+2025-10-26 16:23:50,149 [INFO] Se asigno la etiqueta sin_clasificar a nomina_admin.pdf
+2025-10-26 16:23:50,150 [INFO] Se limpio la estructura del documento
+2025-10-26 16:23:50,153 [INFO] Se agregaron campos detectados por IA a nomina_tecnico.pdf
+2025-10-26 16:23:50,153 [INFO] Se asigno la etiqueta sin_clasificar a nomina_tecnico.pdf
+2025-10-26 16:23:50,154 [INFO] Se limpio la estructura del documento
+2025-10-26 16:23:50,921 [INFO] Se exporto el resultado a Excel
+2025-10-26 16:23:50,929 [INFO] Se exporto el resultado a CSV
+2025-10-26 16:23:50,929 [INFO] Se finalizo el procesamiento
+2025-10-26 16:34:20,546 [INFO] Se detuvo el programador
+2025-10-26 16:38:08,847 [INFO] Se configuro el logger y se preparo la salida de logs
+2025-10-26 16:38:08,848 [INFO] Se cargo la configuracion desde config.json
+2025-10-26 16:38:08,849 [INFO] Se construyo el contexto de procesamiento
+2025-10-26 16:38:08,868 [INFO] Se inicio la instancia de APScheduler
+2025-10-26 16:38:08,868 [INFO] Se preparo el estado inicial de la GUI
+2025-10-26 16:38:08,868 [INFO] Se inicio la interfaz grafica
+2025-10-26 16:38:39,022 [INFO] Se actualizo el contexto con los datos de la GUI
+2025-10-26 16:38:39,022 [INFO] Se lanzo el hilo de procesamiento en segundo plano
+2025-10-26 16:38:39,023 [INFO] Se inicio la lectura de PDFs
+2025-10-26 16:38:39,061 [INFO] Se extrajo el texto de factura_demo.pdf con pdfplumber
+2025-10-26 16:38:39,515 [INFO] Se analizo el PDF factura_demo.pdf
+2025-10-26 16:38:39,548 [INFO] Se extrajo el texto de factura_internacional.pdf con pdfplumber
+2025-10-26 16:38:39,931 [INFO] Se analizo el PDF factura_internacional.pdf
+2025-10-26 16:38:39,968 [INFO] Se extrajo el texto de factura_servicios.pdf con pdfplumber
+2025-10-26 16:38:40,364 [INFO] Se analizo el PDF factura_servicios.pdf
+2025-10-26 16:38:40,397 [INFO] Se extrajo el texto de nomina_admin.pdf con pdfplumber
+2025-10-26 16:38:40,788 [INFO] Se analizo el PDF nomina_admin.pdf
+2025-10-26 16:38:40,821 [INFO] Se extrajo el texto de nomina_tecnico.pdf con pdfplumber
+2025-10-26 16:38:41,220 [INFO] Se analizo el PDF nomina_tecnico.pdf
+2025-10-26 16:38:41,220 [INFO] Se agregaron campos detectados por IA a factura_demo.pdf
+2025-10-26 16:38:41,220 [INFO] Se asigno la etiqueta sin_clasificar a factura_demo.pdf
+2025-10-26 16:38:41,222 [INFO] Se limpio la estructura del documento
+2025-10-26 16:38:41,223 [INFO] Se agregaron campos detectados por IA a factura_internacional.pdf
+2025-10-26 16:38:41,223 [INFO] Se asigno la etiqueta sin_clasificar a factura_internacional.pdf
+2025-10-26 16:38:41,224 [INFO] Se limpio la estructura del documento
+2025-10-26 16:38:41,230 [INFO] Se agregaron campos detectados por IA a factura_servicios.pdf
+2025-10-26 16:38:41,230 [INFO] Se asigno la etiqueta sin_clasificar a factura_servicios.pdf
+2025-10-26 16:38:41,232 [INFO] Se limpio la estructura del documento
+2025-10-26 16:38:41,234 [INFO] Se agregaron campos detectados por IA a nomina_admin.pdf
+2025-10-26 16:38:41,234 [INFO] Se asigno la etiqueta sin_clasificar a nomina_admin.pdf
+2025-10-26 16:38:41,235 [INFO] Se limpio la estructura del documento
+2025-10-26 16:38:41,240 [INFO] Se agregaron campos detectados por IA a nomina_tecnico.pdf
+2025-10-26 16:38:41,240 [INFO] Se asigno la etiqueta sin_clasificar a nomina_tecnico.pdf
+2025-10-26 16:38:41,241 [INFO] Se limpio la estructura del documento
+2025-10-26 16:38:41,779 [INFO] Se exporto factura_demo.xlsx a Excel
+2025-10-26 16:38:41,796 [INFO] Se exporto factura_internacional.xlsx a Excel
+2025-10-26 16:38:41,812 [INFO] Se exporto factura_servicios.xlsx a Excel
+2025-10-26 16:38:41,827 [INFO] Se exporto nomina_admin.xlsx a Excel
+2025-10-26 16:38:41,843 [INFO] Se exporto nomina_tecnico.xlsx a Excel
+2025-10-26 16:38:41,861 [INFO] Se exporto factura_demo.csv a CSV
+2025-10-26 16:38:41,863 [INFO] Se exporto factura_internacional.csv a CSV
+2025-10-26 16:38:41,865 [INFO] Se exporto factura_servicios.csv a CSV
+2025-10-26 16:38:41,867 [INFO] Se exporto nomina_admin.csv a CSV
+2025-10-26 16:38:41,869 [INFO] Se exporto nomina_tecnico.csv a CSV
+2025-10-26 16:38:41,871 [INFO] Se finalizo el procesamiento
+2025-10-26 16:39:39,209 [INFO] Se detuvo el programador
+2025-10-26 17:07:09,011 [INFO] Se configuro el logger y se preparo la salida de logs
+2025-10-26 17:07:09,012 [INFO] Se cargo la configuracion desde config.json
+2025-10-26 17:07:09,013 [INFO] Se construyo el contexto de procesamiento
+2025-10-26 17:07:09,032 [INFO] Se inicio la instancia de APScheduler
+2025-10-26 17:07:09,032 [INFO] Se preparo el estado inicial de la GUI
+2025-10-26 17:07:09,032 [INFO] Se inicio la interfaz grafica
+2025-10-26 17:08:06,554 [INFO] Se actualizo el contexto con los datos de la GUI
+2025-10-26 17:08:06,555 [INFO] Se lanzo el hilo de procesamiento en segundo plano
+2025-10-26 17:08:06,556 [INFO] Se inicio la lectura de PDFs
+2025-10-26 17:08:06,585 [INFO] Se extrajo el texto de factura_falsa_1.pdf con pdfplumber
+2025-10-26 17:08:07,039 [INFO] Se analizo el PDF factura_falsa_1.pdf
+2025-10-26 17:08:07,060 [INFO] Se extrajo el texto de factura_falsa_2.pdf con pdfplumber
+2025-10-26 17:08:07,425 [INFO] Se analizo el PDF factura_falsa_2.pdf
+2025-10-26 17:08:07,445 [INFO] Se extrajo el texto de factura_falsa_3.pdf con pdfplumber
+2025-10-26 17:08:07,822 [INFO] Se analizo el PDF factura_falsa_3.pdf
+2025-10-26 17:08:07,843 [INFO] Se extrajo el texto de factura_falsa_4.pdf con pdfplumber
+2025-10-26 17:08:08,209 [INFO] Se analizo el PDF factura_falsa_4.pdf
+2025-10-26 17:08:08,232 [INFO] Se extrajo el texto de factura_falsa_5.pdf con pdfplumber
+2025-10-26 17:08:08,598 [INFO] Se analizo el PDF factura_falsa_5.pdf
+2025-10-26 17:08:08,619 [INFO] Se extrajo el texto de factura_falsa_6 (1).pdf con pdfplumber
+2025-10-26 17:08:09,011 [INFO] Se analizo el PDF factura_falsa_6 (1).pdf
+2025-10-26 17:08:09,032 [INFO] Se extrajo el texto de factura_falsa_6.pdf con pdfplumber
+2025-10-26 17:08:09,403 [INFO] Se analizo el PDF factura_falsa_6.pdf
+2025-10-26 17:08:09,423 [INFO] Se extrajo el texto de nomina_falsa_1.pdf con pdfplumber
+2025-10-26 17:08:09,788 [INFO] Se analizo el PDF nomina_falsa_1.pdf
+2025-10-26 17:08:09,809 [INFO] Se extrajo el texto de nomina_falsa_2.pdf con pdfplumber
+2025-10-26 17:08:10,193 [INFO] Se analizo el PDF nomina_falsa_2.pdf
+2025-10-26 17:08:10,217 [INFO] Se extrajo el texto de nomina_falsa_3.pdf con pdfplumber
+2025-10-26 17:08:10,600 [INFO] Se analizo el PDF nomina_falsa_3.pdf
+2025-10-26 17:08:10,620 [INFO] Se extrajo el texto de nomina_falsa_4 (1).pdf con pdfplumber
+2025-10-26 17:08:10,992 [INFO] Se analizo el PDF nomina_falsa_4 (1).pdf
+2025-10-26 17:08:11,012 [INFO] Se extrajo el texto de nomina_falsa_4.pdf con pdfplumber
+2025-10-26 17:08:11,384 [INFO] Se analizo el PDF nomina_falsa_4.pdf
+2025-10-26 17:08:11,405 [INFO] Se extrajo el texto de nomina_falsa_5.pdf con pdfplumber
+2025-10-26 17:08:11,787 [INFO] Se analizo el PDF nomina_falsa_5.pdf
+2025-10-26 17:08:11,808 [INFO] Se extrajo el texto de nomina_falsa_6.pdf con pdfplumber
+2025-10-26 17:08:12,166 [INFO] Se analizo el PDF nomina_falsa_6.pdf
+2025-10-26 17:08:12,166 [INFO] Se agregaron campos detectados por IA a factura_falsa_1.pdf
+2025-10-26 17:08:12,166 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_1.pdf
+2025-10-26 17:08:12,168 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,170 [INFO] Se agregaron campos detectados por IA a factura_falsa_2.pdf
+2025-10-26 17:08:12,170 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_2.pdf
+2025-10-26 17:08:12,172 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,175 [INFO] Se agregaron campos detectados por IA a factura_falsa_3.pdf
+2025-10-26 17:08:12,175 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_3.pdf
+2025-10-26 17:08:12,176 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,179 [INFO] Se agregaron campos detectados por IA a factura_falsa_4.pdf
+2025-10-26 17:08:12,179 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_4.pdf
+2025-10-26 17:08:12,180 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,183 [INFO] Se agregaron campos detectados por IA a factura_falsa_5.pdf
+2025-10-26 17:08:12,184 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_5.pdf
+2025-10-26 17:08:12,184 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,187 [INFO] Se agregaron campos detectados por IA a factura_falsa_6 (1).pdf
+2025-10-26 17:08:12,187 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_6 (1).pdf
+2025-10-26 17:08:12,188 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,194 [INFO] Se agregaron campos detectados por IA a factura_falsa_6.pdf
+2025-10-26 17:08:12,194 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_6.pdf
+2025-10-26 17:08:12,195 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,199 [INFO] Se agregaron campos detectados por IA a nomina_falsa_1.pdf
+2025-10-26 17:08:12,199 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_1.pdf
+2025-10-26 17:08:12,200 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,201 [INFO] Se agregaron campos detectados por IA a nomina_falsa_2.pdf
+2025-10-26 17:08:12,201 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_2.pdf
+2025-10-26 17:08:12,202 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,209 [INFO] Se agregaron campos detectados por IA a nomina_falsa_3.pdf
+2025-10-26 17:08:12,210 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_3.pdf
+2025-10-26 17:08:12,211 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,212 [INFO] Se agregaron campos detectados por IA a nomina_falsa_4 (1).pdf
+2025-10-26 17:08:12,212 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_4 (1).pdf
+2025-10-26 17:08:12,213 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,216 [INFO] Se agregaron campos detectados por IA a nomina_falsa_4.pdf
+2025-10-26 17:08:12,217 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_4.pdf
+2025-10-26 17:08:12,217 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,224 [INFO] Se agregaron campos detectados por IA a nomina_falsa_5.pdf
+2025-10-26 17:08:12,224 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_5.pdf
+2025-10-26 17:08:12,226 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,229 [INFO] Se agregaron campos detectados por IA a nomina_falsa_6.pdf
+2025-10-26 17:08:12,229 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_6.pdf
+2025-10-26 17:08:12,230 [INFO] Se limpio la estructura del documento
+2025-10-26 17:08:12,762 [INFO] Se exporto factura_falsa_1.xlsx a Excel
+2025-10-26 17:08:12,776 [INFO] Se exporto factura_falsa_2.xlsx a Excel
+2025-10-26 17:08:12,804 [INFO] Se exporto factura_falsa_3.xlsx a Excel
+2025-10-26 17:08:12,818 [INFO] Se exporto factura_falsa_4.xlsx a Excel
+2025-10-26 17:08:12,832 [INFO] Se exporto factura_falsa_5.xlsx a Excel
+2025-10-26 17:08:12,847 [INFO] Se exporto factura_falsa_6__1.xlsx a Excel
+2025-10-26 17:08:12,862 [INFO] Se exporto factura_falsa_6.xlsx a Excel
+2025-10-26 17:08:12,876 [INFO] Se exporto nomina_falsa_1.xlsx a Excel
+2025-10-26 17:08:12,890 [INFO] Se exporto nomina_falsa_2.xlsx a Excel
+2025-10-26 17:08:12,904 [INFO] Se exporto nomina_falsa_3.xlsx a Excel
+2025-10-26 17:08:12,919 [INFO] Se exporto nomina_falsa_4__1.xlsx a Excel
+2025-10-26 17:08:12,933 [INFO] Se exporto nomina_falsa_4.xlsx a Excel
+2025-10-26 17:08:12,947 [INFO] Se exporto nomina_falsa_5.xlsx a Excel
+2025-10-26 17:08:12,962 [INFO] Se exporto nomina_falsa_6.xlsx a Excel
+2025-10-26 17:08:12,967 [INFO] Se exporto factura_falsa_1.csv a CSV
+2025-10-26 17:08:12,969 [INFO] Se exporto factura_falsa_2.csv a CSV
+2025-10-26 17:08:12,971 [INFO] Se exporto factura_falsa_3.csv a CSV
+2025-10-26 17:08:12,972 [INFO] Se exporto factura_falsa_4.csv a CSV
+2025-10-26 17:08:12,974 [INFO] Se exporto factura_falsa_5.csv a CSV
+2025-10-26 17:08:12,976 [INFO] Se exporto factura_falsa_6__1.csv a CSV
+2025-10-26 17:08:12,977 [INFO] Se exporto factura_falsa_6.csv a CSV
+2025-10-26 17:08:12,979 [INFO] Se exporto nomina_falsa_1.csv a CSV
+2025-10-26 17:08:12,981 [INFO] Se exporto nomina_falsa_2.csv a CSV
+2025-10-26 17:08:12,982 [INFO] Se exporto nomina_falsa_3.csv a CSV
+2025-10-26 17:08:12,984 [INFO] Se exporto nomina_falsa_4__1.csv a CSV
+2025-10-26 17:08:12,985 [INFO] Se exporto nomina_falsa_4.csv a CSV
+2025-10-26 17:08:12,987 [INFO] Se exporto nomina_falsa_5.csv a CSV
+2025-10-26 17:08:12,989 [INFO] Se exporto nomina_falsa_6.csv a CSV
+2025-10-26 17:08:12,992 [INFO] Se finalizo el procesamiento
+2025-10-26 17:08:21,566 [INFO] Se detuvo el programador
+2025-10-26 17:41:25,456 [INFO] Se configuro el logger y se preparo la salida de logs
+2025-10-26 17:41:25,457 [INFO] Se cargo la configuracion desde config.json
+2025-10-26 17:41:25,458 [INFO] Se construyo el contexto de procesamiento
+2025-10-26 17:41:25,477 [INFO] Se inicio la instancia de APScheduler
+2025-10-26 17:41:25,478 [INFO] Se preparo el estado inicial de la GUI
+2025-10-26 17:41:25,478 [INFO] Se inicio la interfaz grafica
+2025-10-26 17:42:10,263 [INFO] Se actualizo el contexto con los datos de la GUI
+2025-10-26 17:42:10,263 [INFO] Se lanzo el hilo de procesamiento en segundo plano
+2025-10-26 17:42:10,264 [INFO] Se inicio la lectura de PDFs
+2025-10-26 17:42:10,294 [INFO] Se extrajo el texto de factura_falsa_1.pdf con pdfplumber
+2025-10-26 17:42:10,725 [INFO] Se analizo el PDF factura_falsa_1.pdf
+2025-10-26 17:42:10,746 [INFO] Se extrajo el texto de factura_falsa_2.pdf con pdfplumber
+2025-10-26 17:42:11,117 [INFO] Se analizo el PDF factura_falsa_2.pdf
+2025-10-26 17:42:11,138 [INFO] Se extrajo el texto de factura_falsa_3.pdf con pdfplumber
+2025-10-26 17:42:11,494 [INFO] Se analizo el PDF factura_falsa_3.pdf
+2025-10-26 17:42:11,515 [INFO] Se extrajo el texto de factura_falsa_4.pdf con pdfplumber
+2025-10-26 17:42:11,873 [INFO] Se analizo el PDF factura_falsa_4.pdf
+2025-10-26 17:42:11,896 [INFO] Se extrajo el texto de factura_falsa_5.pdf con pdfplumber
+2025-10-26 17:42:12,254 [INFO] Se analizo el PDF factura_falsa_5.pdf
+2025-10-26 17:42:12,275 [INFO] Se extrajo el texto de factura_falsa_6 (1).pdf con pdfplumber
+2025-10-26 17:42:12,632 [INFO] Se analizo el PDF factura_falsa_6 (1).pdf
+2025-10-26 17:42:12,653 [INFO] Se extrajo el texto de factura_falsa_6.pdf con pdfplumber
+2025-10-26 17:42:13,012 [INFO] Se analizo el PDF factura_falsa_6.pdf
+2025-10-26 17:42:13,036 [INFO] Se extrajo el texto de nomina_falsa_1.pdf con pdfplumber
+2025-10-26 17:42:13,413 [INFO] Se analizo el PDF nomina_falsa_1.pdf
+2025-10-26 17:42:13,434 [INFO] Se extrajo el texto de nomina_falsa_2.pdf con pdfplumber
+2025-10-26 17:42:13,799 [INFO] Se analizo el PDF nomina_falsa_2.pdf
+2025-10-26 17:42:13,823 [INFO] Se extrajo el texto de nomina_falsa_3.pdf con pdfplumber
+2025-10-26 17:42:14,182 [INFO] Se analizo el PDF nomina_falsa_3.pdf
+2025-10-26 17:42:14,203 [INFO] Se extrajo el texto de nomina_falsa_4 (1).pdf con pdfplumber
+2025-10-26 17:42:14,557 [INFO] Se analizo el PDF nomina_falsa_4 (1).pdf
+2025-10-26 17:42:14,577 [INFO] Se extrajo el texto de nomina_falsa_4.pdf con pdfplumber
+2025-10-26 17:42:14,934 [INFO] Se analizo el PDF nomina_falsa_4.pdf
+2025-10-26 17:42:14,958 [INFO] Se extrajo el texto de nomina_falsa_5.pdf con pdfplumber
+2025-10-26 17:42:15,336 [INFO] Se analizo el PDF nomina_falsa_5.pdf
+2025-10-26 17:42:15,358 [INFO] Se extrajo el texto de nomina_falsa_6.pdf con pdfplumber
+2025-10-26 17:42:15,726 [INFO] Se analizo el PDF nomina_falsa_6.pdf
+2025-10-26 17:42:15,727 [INFO] Se agregaron campos detectados por IA a factura_falsa_1.pdf
+2025-10-26 17:42:15,727 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_1.pdf
+2025-10-26 17:42:15,729 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,731 [INFO] Se agregaron campos detectados por IA a factura_falsa_2.pdf
+2025-10-26 17:42:15,731 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_2.pdf
+2025-10-26 17:42:15,733 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,736 [INFO] Se agregaron campos detectados por IA a factura_falsa_3.pdf
+2025-10-26 17:42:15,736 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_3.pdf
+2025-10-26 17:42:15,737 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,740 [INFO] Se agregaron campos detectados por IA a factura_falsa_4.pdf
+2025-10-26 17:42:15,740 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_4.pdf
+2025-10-26 17:42:15,741 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,745 [INFO] Se agregaron campos detectados por IA a factura_falsa_5.pdf
+2025-10-26 17:42:15,745 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_5.pdf
+2025-10-26 17:42:15,747 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,750 [INFO] Se agregaron campos detectados por IA a factura_falsa_6 (1).pdf
+2025-10-26 17:42:15,750 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_6 (1).pdf
+2025-10-26 17:42:15,751 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,755 [INFO] Se agregaron campos detectados por IA a factura_falsa_6.pdf
+2025-10-26 17:42:15,755 [INFO] Se asigno la etiqueta sin_clasificar a factura_falsa_6.pdf
+2025-10-26 17:42:15,756 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,760 [INFO] Se agregaron campos detectados por IA a nomina_falsa_1.pdf
+2025-10-26 17:42:15,760 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_1.pdf
+2025-10-26 17:42:15,762 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,764 [INFO] Se agregaron campos detectados por IA a nomina_falsa_2.pdf
+2025-10-26 17:42:15,765 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_2.pdf
+2025-10-26 17:42:15,765 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,770 [INFO] Se agregaron campos detectados por IA a nomina_falsa_3.pdf
+2025-10-26 17:42:15,770 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_3.pdf
+2025-10-26 17:42:15,771 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,777 [INFO] Se agregaron campos detectados por IA a nomina_falsa_4 (1).pdf
+2025-10-26 17:42:15,777 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_4 (1).pdf
+2025-10-26 17:42:15,778 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,781 [INFO] Se agregaron campos detectados por IA a nomina_falsa_4.pdf
+2025-10-26 17:42:15,781 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_4.pdf
+2025-10-26 17:42:15,782 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,783 [INFO] Se agregaron campos detectados por IA a nomina_falsa_5.pdf
+2025-10-26 17:42:15,783 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_5.pdf
+2025-10-26 17:42:15,784 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:15,792 [INFO] Se agregaron campos detectados por IA a nomina_falsa_6.pdf
+2025-10-26 17:42:15,792 [INFO] Se asigno la etiqueta sin_clasificar a nomina_falsa_6.pdf
+2025-10-26 17:42:15,793 [INFO] Se limpio la estructura del documento
+2025-10-26 17:42:16,335 [INFO] Se exporto factura_falsa_1.xlsx a Excel
+2025-10-26 17:42:16,349 [INFO] Se exporto factura_falsa_2.xlsx a Excel
+2025-10-26 17:42:16,363 [INFO] Se exporto factura_falsa_3.xlsx a Excel
+2025-10-26 17:42:16,378 [INFO] Se exporto factura_falsa_4.xlsx a Excel
+2025-10-26 17:42:16,392 [INFO] Se exporto factura_falsa_5.xlsx a Excel
+2025-10-26 17:42:16,407 [INFO] Se exporto factura_falsa_6__1.xlsx a Excel
+2025-10-26 17:42:16,422 [INFO] Se exporto factura_falsa_6.xlsx a Excel
+2025-10-26 17:42:16,436 [INFO] Se exporto nomina_falsa_1.xlsx a Excel
+2025-10-26 17:42:16,450 [INFO] Se exporto nomina_falsa_2.xlsx a Excel
+2025-10-26 17:42:16,465 [INFO] Se exporto nomina_falsa_3.xlsx a Excel
+2025-10-26 17:42:16,480 [INFO] Se exporto nomina_falsa_4__1.xlsx a Excel
+2025-10-26 17:42:16,494 [INFO] Se exporto nomina_falsa_4.xlsx a Excel
+2025-10-26 17:42:16,509 [INFO] Se exporto nomina_falsa_5.xlsx a Excel
+2025-10-26 17:42:16,523 [INFO] Se exporto nomina_falsa_6.xlsx a Excel
+2025-10-26 17:42:16,528 [INFO] Se exporto factura_falsa_1.csv a CSV
+2025-10-26 17:42:16,530 [INFO] Se exporto factura_falsa_2.csv a CSV
+2025-10-26 17:42:16,531 [INFO] Se exporto factura_falsa_3.csv a CSV
+2025-10-26 17:42:16,533 [INFO] Se exporto factura_falsa_4.csv a CSV
+2025-10-26 17:42:16,535 [INFO] Se exporto factura_falsa_5.csv a CSV
+2025-10-26 17:42:16,536 [INFO] Se exporto factura_falsa_6__1.csv a CSV
+2025-10-26 17:42:16,538 [INFO] Se exporto factura_falsa_6.csv a CSV
+2025-10-26 17:42:16,540 [INFO] Se exporto nomina_falsa_1.csv a CSV
+2025-10-26 17:42:16,541 [INFO] Se exporto nomina_falsa_2.csv a CSV
+2025-10-26 17:42:16,543 [INFO] Se exporto nomina_falsa_3.csv a CSV
+2025-10-26 17:42:16,544 [INFO] Se exporto nomina_falsa_4__1.csv a CSV
+2025-10-26 17:42:16,546 [INFO] Se exporto nomina_falsa_4.csv a CSV
+2025-10-26 17:42:16,547 [INFO] Se exporto nomina_falsa_5.csv a CSV
+2025-10-26 17:42:16,549 [INFO] Se exporto nomina_falsa_6.csv a CSV
+2025-10-26 17:42:16,550 [INFO] Se genero el informe de procesamiento en informe_proceso.txt
+2025-10-26 17:42:16,551 [INFO] Se finalizo el procesamiento
+2025-10-26 17:42:56,685 [INFO] Se detuvo el programador
